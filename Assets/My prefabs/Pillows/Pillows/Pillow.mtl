@@ -1,0 +1,50 @@
+# 3ds Max Wavefront OBJ Exporter v0.97b - (c)2007 guruware
+# File Created: 04.06.2019 09:17:40
+
+newmtl Pillow1
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 1.0000 1.0000 1.0000
+	Kd 1.0000 1.0000 1.0000
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka N:\M n B\_MESH\P mesh\Pillow\Pillow1Albedo.png
+	map_Kd N:\M n B\_MESH\P mesh\Pillow\Pillow1Albedo.png
+	map_Ks N:\M n B\_MESH\P mesh\Pillow\Pillow1Rough.png
+	map_bump -bm 0.3000 Map__2_Normal_Bump.png
+
+newmtl Pillow2
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 1.0000 1.0000 1.0000
+	Kd 1.0000 1.0000 1.0000
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka N:\M n B\_MESH\P mesh\Pillow\Pillow2Albedo.png
+	map_Kd N:\M n B\_MESH\P mesh\Pillow\Pillow2Albedo.png
+	map_Ks N:\M n B\_MESH\P mesh\Pillow\Pillow2Rough.png
+	map_bump -bm 0.3000 Map__6_Normal_Bump.png
+
+newmtl Pillow3
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 1.0000 1.0000 1.0000
+	Kd 1.0000 1.0000 1.0000
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka N:\M n B\_MESH\P mesh\Pillow\Pillow3Albedo.png
+	map_Kd N:\M n B\_MESH\P mesh\Pillow\Pillow3Albedo.png
+	map_Ks N:\M n B\_MESH\P mesh\Pillow\Pillow3Rough.png
+	map_bump -bm 0.3000 Map__10_Normal_Bump.png
